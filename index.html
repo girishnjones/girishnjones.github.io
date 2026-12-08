@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Girish Gabriel Nawani Jones, brand strategy and live event marketing</title>
+<meta name="claude:search" content="Marketing portfolio for Girish Gabriel Nawani Jones, covering brand strategy, live event activation and marketing analytics. Visitors browse fourteen projects, open any one to page through its slide deck, and explore interactive bar charts built from two analytics studies. Near-black and bone editorial design with a single blue accent, condensed uppercase display type and scroll-driven motion. Also described as a personal site, CV site or creative portfolio.">
 <meta name="description" content="Portfolio of Girish Gabriel Nawani Jones. Brand strategy, live event activation and marketing analytics. Boston, MA. Available January 2027.">
 <meta name="theme-color" content="#09090A">
 <meta property="og:title" content="Girish Gabriel Nawani Jones, marketing portfolio">
@@ -103,10 +104,23 @@ section{padding:clamp(66px,8.2vw,120px) 0}
 }
 
 /* ---- hero ---- */
-#hero{padding-top:clamp(104px,13vh,150px);padding-bottom:clamp(54px,7vw,96px);position:relative}
+#hero{padding-top:clamp(100px,12.5vh,144px);padding-bottom:clamp(48px,6vw,84px);position:relative}
+/* names the work covers, the page's single marquee */
+.namestrip{display:flex;align-items:center;gap:18px;margin-top:clamp(28px,3.6vw,44px);padding-top:18px;
+  border-top:1px solid var(--line-d)}
+.ns-label{flex-shrink:0}
+.ns-view{overflow:hidden;flex:1;min-width:0;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 3%,#000 93%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 3%,#000 93%,transparent)}
+.ns-track{display:flex;width:max-content;animation:ns 46s linear infinite}
+.ns-track span{font-weight:800;font-stretch:76%;text-transform:uppercase;font-size:clamp(15px,1.5vw,19px);
+  letter-spacing:-.005em;white-space:nowrap;color:var(--on-dark);display:flex;align-items:center}
+.ns-track span::after{content:"/";margin:0 26px;color:var(--on-dark-2);font-weight:400;font-stretch:100%}
+@keyframes ns{to{transform:translateX(-50%)}}
+
 .spine{position:absolute;left:calc(var(--pad) - 26px);top:50%;transform:translateY(-50%) rotate(180deg);
   writing-mode:vertical-rl;font-family:var(--mono);font-weight:700;font-size:10.5px;letter-spacing:.3em;
-  text-transform:uppercase;color:var(--on-dark-2);opacity:.6;pointer-events:none;user-select:none}
+  text-transform:uppercase;color:var(--on-dark-2);opacity:.6;pointer-events:none;user-select:none;z-index:2}
 @media (max-width:1180px){.spine{display:none}}
 .hero{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(300px,.72fr);gap:clamp(30px,4.4vw,64px);
   align-items:end}
@@ -329,7 +343,8 @@ body.ready .rise:nth-of-type(4){transition-delay:180ms}
 .stag.in>*:nth-child(n+5){transition-delay:240ms}
 
 @media (max-width:960px){
-  .hero{grid-template-columns:1fr;gap:34px}
+  .hero{grid-template-columns:1fr;gap:28px}
+  .namestrip{gap:14px}
   .lu{grid-template-columns:clamp(84px,22vw,120px) minmax(0,1fr);row-gap:10px}
   .lu-m{grid-column:2;text-align:left;display:flex;gap:14px}
   .cap{grid-template-columns:1fr;gap:12px}
@@ -354,6 +369,8 @@ body.ready .rise:nth-of-type(4){transition-delay:180ms}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
+  .ns-track{animation:none}
+  .ns-view{overflow-x:auto}
   *{transition-duration:.001ms!important;animation-duration:.001ms!important}
   .rv{clip-path:none}
   .stag>*,.rise{opacity:1;transform:none}
@@ -390,13 +407,17 @@ body.ready .rise:nth-of-type(4){transition-delay:180ms}
         <div>
           <p class="kicker meta rise">Brand strategy / Live events / Marketing analytics</p>
           <h1 class="d1 hero-type">Girish Nawani Jones</h1>
-          <p class="lead rise">Bilingual marketing professional from the Dominican Republic. Background spans live event production, sponsorship activation, digital marketing and social media analytics. Master of International Marketing from Hult International Business School, based in Boston.</p>
+          <p class="lead rise">Bilingual marketing professional from the Dominican Republic. Live event production, sponsorship activation, digital marketing and social media analytics. Master of International Marketing from Hult, based in Boston.</p>
           <div class="acts rise">
             <a href="#work" class="btn">See the work</a>
             <a href="https://linkedin.com/in/girishjones/" target="_blank" rel="noopener" class="btn line">LinkedIn</a>
           </div>
         </div>
         <dl class="cred rise"><div class="row"><dt>Based in</dt><dd>Boston, MA</dd></div><div class="row"><dt>Languages</dt><dd>Spanish, English</dd></div><div class="row"><dt>Authorization</dt><dd>F-1 OPT, STEM, 3 years</dd></div><div class="row"><dt>Availability</dt><dd>January 2027</dd></div></dl>
+      </div>
+      <div class="namestrip rise">
+        <span class="ns-label meta">Work covering</span>
+        <div class="ns-view"><div class="ns-track"><span>Tiffany and Co.</span><span>Coca-Cola</span><span>Sonos</span><span>Dolce and Gabbana</span><span>EF Education First</span><span>FIFA World Cup 2026</span><span>T-Mobile</span><span>Golden Goose</span><span>Renaissance Technologies</span><span>NBA</span><span>Tiffany and Co.</span><span>Coca-Cola</span><span>Sonos</span><span>Dolce and Gabbana</span><span>EF Education First</span><span>FIFA World Cup 2026</span><span>T-Mobile</span><span>Golden Goose</span><span>Renaissance Technologies</span><span>NBA</span></div></div>
       </div>
     </div>
   </header>
